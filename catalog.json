@@ -1,0 +1,338 @@
+[
+  {
+    "id": 1,
+    "name": "Rice (ಅಕ್ಕಿ)",
+    "cat": "Rice & grains",
+    "emoji": "🍚",
+    "price": 58
+  },
+  {
+    "id": 2,
+    "name": "Wheat flour (Atta) (ಗೋಧಿ ಹಿಟ್ಟು)",
+    "cat": "Rice & grains",
+    "emoji": "🌾",
+    "price": 42
+  },
+  {
+    "id": 3,
+    "name": "Ragi (ರಾಗಿ)",
+    "cat": "Rice & grains",
+    "emoji": "🌾",
+    "price": 48
+  },
+  {
+    "id": 4,
+    "name": "Toor dal (ತೊಗರಿಬೇಳೆ)",
+    "cat": "Dal & pulses",
+    "emoji": "🫘",
+    "price": 145
+  },
+  {
+    "id": 5,
+    "name": "Moong dal (ಹೆಸರುಬೇಳೆ)",
+    "cat": "Dal & pulses",
+    "emoji": "🫘",
+    "price": 125
+  },
+  {
+    "id": 6,
+    "name": "Chana dal (ಕಡಲೆಬೇಳೆ)",
+    "cat": "Dal & pulses",
+    "emoji": "🫘",
+    "price": 95
+  },
+  {
+    "id": 7,
+    "name": "Urad dal (ಉದ್ದಿನಬೇಳೆ)",
+    "cat": "Dal & pulses",
+    "emoji": "🫘",
+    "price": 130
+  },
+  {
+    "id": 8,
+    "name": "Masoor dal (ಮಸೂರ್ ಬೇಳೆ)",
+    "cat": "Dal & pulses",
+    "emoji": "🫘",
+    "price": 105
+  },
+  {
+    "id": 9,
+    "name": "Groundnuts (ಕಡಲೆಕಾಯಿ)",
+    "cat": "Dal & pulses",
+    "emoji": "🥜",
+    "price": 120
+  },
+  {
+    "id": 10,
+    "name": "Sugar (ಸಕ್ಕರೆ)",
+    "cat": "Daily essentials",
+    "emoji": "🍬",
+    "price": 45
+  },
+  {
+    "id": 11,
+    "name": "Salt (ಉಪ್ಪು)",
+    "cat": "Daily essentials",
+    "emoji": "🧂",
+    "price": 22
+  },
+  {
+    "id": 12,
+    "name": "Jaggery (ಬೆಲ್ಲ)",
+    "cat": "Daily essentials",
+    "emoji": "🟤",
+    "price": 65
+  },
+  {
+    "id": 13,
+    "name": "Cooking oil (ಅಡುಗೆ ಎಣ್ಣೆ)",
+    "cat": "Daily essentials",
+    "emoji": "🫗",
+    "price": 145
+  },
+  {
+    "id": 14,
+    "name": "Tea powder (ಚಹಾ ಪುಡಿ)",
+    "cat": "Daily essentials",
+    "emoji": "🍵",
+    "price": 220
+  },
+  {
+    "id": 15,
+    "name": "Onion (ಈರುಳ್ಳಿ)",
+    "cat": "Vegetables",
+    "emoji": "🧅",
+    "price": 40
+  },
+  {
+    "id": 16,
+    "name": "Potato (ಆಲೂಗಡ್ಡೆ)",
+    "cat": "Vegetables",
+    "emoji": "🥔",
+    "price": 35
+  },
+  {
+    "id": 17,
+    "name": "Tomato (ಟೊಮೇಟೊ)",
+    "cat": "Vegetables",
+    "emoji": "🍅",
+    "price": 30
+  },
+  {
+    "id": 18,
+    "name": "Garlic (ಬೆಳ್ಳುಳ್ಳಿ)",
+    "cat": "Vegetables",
+    "emoji": "🧄",
+    "price": 180
+  },
+  {
+    "id": 19,
+    "name": "Ginger (ಶುಂಠಿ)",
+    "cat": "Vegetables",
+    "emoji": "🫚",
+    "price": 120
+  },
+  {
+    "id": 20,
+    "name": "Brinjal (ಬದನೆಕಾಯಿ)",
+    "cat": "Vegetables",
+    "emoji": "🍆",
+    "price": 45
+  },
+  {
+    "id": 21,
+    "name": "Carrot (ಕ್ಯಾರೆಟ್)",
+    "cat": "Vegetables",
+    "emoji": "🥕",
+    "price": 50
+  },
+  {
+    "id": 22,
+    "name": "Cabbage (ಎಲೆಕೋಸು)",
+    "cat": "Vegetables",
+    "emoji": "🥬",
+    "price": 35
+  },
+  {
+    "id": 23,
+    "name": "Cauliflower (ಹೂಕೋಸು)",
+    "cat": "Vegetables",
+    "emoji": "🥦",
+    "price": 45
+  },
+  {
+    "id": 24,
+    "name": "Beans (ಹುರಳಿಕಾಯಿ)",
+    "cat": "Vegetables",
+    "emoji": "🫛",
+    "price": 70
+  },
+  {
+    "id": 25,
+    "name": "Okra / Ladies finger (ಬೆಂಡೆಕಾಯಿ)",
+    "cat": "Vegetables",
+    "emoji": "🌿",
+    "price": 55
+  },
+  {
+    "id": 26,
+    "name": "Green chilli (ಹಸಿಮೆಣಸಿನಕಾಯಿ)",
+    "cat": "Vegetables",
+    "emoji": "🌶️",
+    "price": 60
+  },
+  {
+    "id": 27,
+    "name": "Cucumber (ಸೌತೆಕಾಯಿ)",
+    "cat": "Vegetables",
+    "emoji": "🥒",
+    "price": 35
+  },
+  {
+    "id": 28,
+    "name": "Bottle gourd (ಸೋರೆಕಾಯಿ)",
+    "cat": "Vegetables",
+    "emoji": "🥒",
+    "price": 35
+  },
+  {
+    "id": 29,
+    "name": "Beetroot (ಬೀಟ್ರೂಟ್)",
+    "cat": "Vegetables",
+    "emoji": "🫜",
+    "price": 45
+  },
+  {
+    "id": 30,
+    "name": "Lemon (ನಿಂಬೆಹಣ್ಣು)",
+    "cat": "Vegetables",
+    "emoji": "🍋",
+    "price": 80
+  },
+  {
+    "id": 31,
+    "name": "Pumpkin (ಕುಂಬಳಕಾಯಿ)",
+    "cat": "Vegetables",
+    "emoji": "🎃",
+    "price": 35
+  },
+  {
+    "id": 32,
+    "name": "Radish (ಮೂಲಂಗಿ)",
+    "cat": "Vegetables",
+    "emoji": "🥕",
+    "price": 35
+  },
+  {
+    "id": 33,
+    "name": "Drumstick (ನುಗ್ಗೆಕಾಯಿ)",
+    "cat": "Vegetables",
+    "emoji": "🥒",
+    "price": 60
+  },
+  {
+    "id": 34,
+    "name": "Ridge gourd (ಹೀರೆಕಾಯಿ)",
+    "cat": "Vegetables",
+    "emoji": "🥒",
+    "price": 45
+  },
+  {
+    "id": 35,
+    "name": "Snake gourd (ಪಡವಲಕಾಯಿ)",
+    "cat": "Vegetables",
+    "emoji": "🥒",
+    "price": 40
+  },
+  {
+    "id": 36,
+    "name": "Bitter gourd (ಹಾಗಲಕಾಯಿ)",
+    "cat": "Vegetables",
+    "emoji": "🥒",
+    "price": 55
+  },
+  {
+    "id": 37,
+    "name": "Capsicum (ದೊಣ್ಣೆ ಮೆಣಸಿನಕಾಯಿ)",
+    "cat": "Vegetables",
+    "emoji": "🫑",
+    "price": 70
+  },
+  {
+    "id": 38,
+    "name": "Raw banana (ಬಾಳೆಕಾಯಿ)",
+    "cat": "Vegetables",
+    "emoji": "🍌",
+    "price": 40
+  },
+  {
+    "id": 39,
+    "name": "Sweet potato (ಸಿಹಿ ಗೆಣಸು)",
+    "cat": "Vegetables",
+    "emoji": "🍠",
+    "price": 45
+  },
+  {
+    "id": 40,
+    "name": "Coriander leaves (ಕೊತ್ತಂಬರಿ ಸೊಪ್ಪು)",
+    "cat": "Vegetables",
+    "emoji": "🌿",
+    "price": 20
+  },
+  {
+    "id": 41,
+    "name": "Mint leaves (ಪುದೀನಾ ಸೊಪ್ಪು)",
+    "cat": "Vegetables",
+    "emoji": "🌿",
+    "price": 20
+  },
+  {
+    "id": 42,
+    "name": "Chilli powder (ಮೆಣಸಿನ ಪುಡಿ)",
+    "cat": "Spices",
+    "emoji": "🌶️",
+    "price": 260
+  },
+  {
+    "id": 43,
+    "name": "Turmeric powder (ಅರಿಶಿನ ಪುಡಿ)",
+    "cat": "Spices",
+    "emoji": "🟡",
+    "price": 220
+  },
+  {
+    "id": 44,
+    "name": "Coriander seeds (ಕೊತ್ತಂಬರಿ ಬೀಜ)",
+    "cat": "Spices",
+    "emoji": "🌿",
+    "price": 150
+  },
+  {
+    "id": 45,
+    "name": "Cumin seeds (ಜೀರಿಗೆ)",
+    "cat": "Spices",
+    "emoji": "🌿",
+    "price": 320
+  },
+  {
+    "id": 46,
+    "name": "Mustard seeds (ಸಾಸಿವೆ)",
+    "cat": "Spices",
+    "emoji": "🌿",
+    "price": 120
+  },
+  {
+    "id": 47,
+    "name": "Pepper (ಕಾಳುಮೆಣಸು)",
+    "cat": "Spices",
+    "emoji": "⚫",
+    "price": 650
+  },
+  {
+    "id": 48,
+    "name": "Tamarind (ಹುಣಸೆಹಣ್ಣು)",
+    "cat": "Spices",
+    "emoji": "🟤",
+    "price": 180
+  }
+]
